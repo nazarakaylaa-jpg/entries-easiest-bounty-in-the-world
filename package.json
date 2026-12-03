@@ -1,0 +1,8 @@
+{
+  "name": "easiest-bounty-in-the-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Easiest Bounty in the World — one word: apricity.",
+  "license": "MIT"
+}
